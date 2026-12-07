@@ -1,4 +1,10 @@
-# Cómo usar el MCP de Metricool
+# Cómo usar el MCP de Metricool (opcional)
+
+> **En la versión de Handly, Metricool es opcional y no está conectado.** Las
+> skills funcionan sin él: los datos salen de las analíticas descargadas de
+> LinkedIn (`linkedin-importar`) y los posts se programan a mano en LinkedIn
+> (`linkedin-community-manager`). Este documento solo aplica si algún día se
+> conecta Metricool.
 
 Las skills que tocan datos o programan usan el conector de Metricool en Claude
 (Personalizar → Conectores → Metricool → conceder acceso). Prueba de que funciona:

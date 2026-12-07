@@ -8,16 +8,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Patrick+Hand&display=swap">
 <style>
+  /* Tipografía de Handly: Beatrice (de pago, no está en Google Fonts).
+     Se carga si está instalada en el ordenador o si sus archivos están en
+     linkedin/fuentes/ (ver SKILL.md). Si no, se ve con Inter y hay que avisar. */
+  @font-face { font-family: "Beatrice"; font-weight: 400; src: local("Beatrice Regular"), local("Beatrice-Regular"), local("Beatrice"), url("../fuentes/beatrice-regular.otf") format("opentype"); }
+  @font-face { font-family: "Beatrice"; font-weight: 500; src: local("Beatrice Medium"), local("Beatrice-Medium"), url("../fuentes/beatrice-medium.otf") format("opentype"); }
+  @font-face { font-family: "Beatrice"; font-weight: 700 800; src: local("Beatrice Bold"), local("Beatrice-Bold"), url("../fuentes/beatrice-bold.otf") format("opentype"); }
   :root {
     --papel: #fdfdfb;
     --tinta: #1a1a1a;
-    --firma: "Nombre Apellido · @usuario";
+    --acento: #eb653e;         /* naranja Handly: para UNA sola cosa (clase .acento) */
+    --firma: "Handly Studio · handly-studio.com";
   }
   * { box-sizing: border-box; margin: 0; }
   body { background: #d6d3d1; }
   .img { width: 1080px; height: 1350px; margin: 40px auto; background: var(--papel); position: relative; box-shadow: 0 10px 40px rgba(0,0,0,.25); }
   .img svg { width: 100%; height: 100%; display: block; }
-  .img::after { content: var(--firma); position: absolute; left: 0; right: 0; bottom: 30px; text-align: center; font: 28px "Patrick Hand", cursive; color: #6b6b6b; }
+  .img::after { content: var(--firma); position: absolute; left: 0; right: 0; bottom: 30px; text-align: center; font: 500 28px "Beatrice", "Inter", sans-serif; color: #6b6b6b; }
 
   /* Trazo de rotulador */
   .t { fill: none; stroke: var(--tinta); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
@@ -29,6 +36,8 @@
   .nombre { font: 50px "Gochi Hand", cursive; fill: var(--tinta); }
   .nota { font: 34px "Patrick Hand", cursive; fill: #3a3a3a; }
   .mini { font: 28px "Patrick Hand", cursive; fill: #3a3a3a; }
+  .t.acento { stroke: var(--acento); }
+  .acento-texto { fill: var(--acento); }
   .pantalla { font: 46px "Gochi Hand", cursive; fill: var(--tinta); }
 
   @media screen { .img { zoom: .45; } }
@@ -112,7 +121,7 @@
   <g filter="url(#trazo)">
     <!-- Título -->
     <text class="titulo" x="540" y="118" text-anchor="middle">Tu equipo de LinkedIn</text>
-    <path class="t" d="M150,148 C380,140 700,156 930,144"/>
+    <path class="t acento" d="M150,148 C380,140 700,156 930,144"/>
     <text class="nota" x="540" y="196" text-anchor="middle">(y nadie en nómina)</text>
 
     <!-- 1 · Redactora (arriba izquierda) -->

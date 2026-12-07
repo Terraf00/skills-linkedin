@@ -7,9 +7,9 @@ description: Escribe posts de LinkedIn en español con la voz de la persona, a p
 
 ## Antes de escribir
 
-1. Lee `linkedin/perfil.md`. Si no existe, dilo y ofrece `linkedin-kickoff`; si
-   la persona prefiere seguir, escribe con su permiso en tono neutro y avisa de
-   que sonará genérico.
+1. Lee el perfil: `linkedin/perfil.md` si existe (o el del conocimiento del
+   Proyecto); si no, `../../referencias/perfil-handly.md`. Respeta sobre todo la
+   voz (sección 6) y las reglas (sección 9).
 2. Lee `../../referencias/ganchos-es.md` y `../../referencias/tics-ia-es.md`.
 3. Si existe `linkedin/plan-semana.md` y el post sale del plan, toma de ahí el
    pilar, el formato y el gancho previsto.
@@ -41,6 +41,19 @@ description: Escribe posts de LinkedIn en español con la voz de la persona, a p
    comentario (el estudio mide un 27% menos de impresiones con enlace). En una
    página de empresa pueden ir en el texto.
 5. **Hashtags:** los que diga el perfil; si no dice nada, ninguno o hasta 3.
+6. **Venta:** la llamada a la acción es la que diga el perfil. En Handly, suave:
+   una pregunta o una invitación a comentar; nada de «contrata», precios ni
+   urgencias.
+
+## Posts de antes / después (pilar de criterio)
+
+Cuando el post enseña una mejora de una pieza genérica o anonimizada:
+
+- La pieza de partida es inventada, genérica o anonimizada. Nunca de un cliente
+  ni de una empresa reconocible, y nunca se habla mal de nadie.
+- El post cuenta 2 o 3 decisiones concretas y por qué (qué se quitó, qué se
+  movió, qué se ganó), como se lo explicarías a un cliente.
+- La imagen la hace `linkedin-infografia` con el estilo antes / después.
 
 ## Revisión antes de enseñarlo
 

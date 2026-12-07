@@ -4,19 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Infografía de LinkedIn</title>
-<!-- Cambia la fuente por la de la marca (perfil, sección 8). -->
+<!-- Marca Handly: Beatrice + naranja. Inter solo como respaldo. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
 <style>
-  /* Marca: cambia estos valores por los del perfil (sección 8). */
+  /* Tipografía de Handly: Beatrice (de pago, no está en Google Fonts).
+     Se carga si está instalada en el ordenador o si sus archivos están en
+     linkedin/fuentes/ (ver SKILL.md). Si no, se ve con Inter y hay que avisar. */
+  @font-face { font-family: "Beatrice"; font-weight: 400; src: local("Beatrice Regular"), local("Beatrice-Regular"), local("Beatrice"), url("../fuentes/beatrice-regular.otf") format("opentype"); }
+  @font-face { font-family: "Beatrice"; font-weight: 500; src: local("Beatrice Medium"), local("Beatrice-Medium"), url("../fuentes/beatrice-medium.otf") format("opentype"); }
+  @font-face { font-family: "Beatrice"; font-weight: 700 800; src: local("Beatrice Bold"), local("Beatrice-Bold"), url("../fuentes/beatrice-bold.otf") format("opentype"); }
+  /* Marca Handly (perfil, sección 8). Versión clara: --fondo #faf4ef y --texto #080808. */
   :root {
-    --fondo: #0f0f10;
-    --texto: #f5f5f4;
+    --fondo: #080808;
+    --texto: #faf4ef;
     --suave: #a8a29e;
     --linea: #2a2a2d;
-    --acento: #f97316;
-    --fuente: "Inter", system-ui, sans-serif;
-    --firma: "Nombre Apellido · @usuario";
+    --acento: #eb653e;         /* naranja Handly */
+    --fuente: "Beatrice", "Inter", system-ui, sans-serif;
+    --firma: "Handly Studio · handly-studio.com";
   }
 
   * { box-sizing: border-box; margin: 0; }
@@ -126,7 +132,7 @@
     <text x="0" y="636" font-size="28" fill="var(--suave)">Ene</text>
     <text x="840" y="636" font-size="28" fill="var(--suave)">Jun</text>
   </svg>
-  <span class="fuente">Fuente: tu cuenta (Metricool)</span>
+  <span class="fuente">Fuente: tu cuenta (analíticas de LinkedIn)</span>
 </section>
 
 </body>

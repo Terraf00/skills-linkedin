@@ -1,22 +1,28 @@
 {
   "name": "equipo-linkedin",
   "owner": {
-    "name": "Lorena Bordonaba"
+    "name": "Handly Studio"
   },
   "metadata": {
-    "description": "Skills de LinkedIn en español para Claude, con Metricool como base."
+    "description": "Skills de LinkedIn en español para Claude, adaptadas a Handly Studio. Funcionan sin Metricool."
   },
   "plugins": [
     {
       "name": "equipo-linkedin",
       "source": "./",
-      "description": "8 skills de LinkedIn en español: kickoff, importar tus datos de LinkedIn, redactora, estratega, analista, community manager, infografías y gráficos, y reunión semanal. Usa el MCP de Metricool para leer tus datos y programar.",
-      "version": "0.2.0",
+      "description": "8 skills de LinkedIn en español adaptadas a Handly Studio: kickoff, importar tus datos de LinkedIn, redactora, estratega (con DataForSEO opcional), analista, community manager, infografías con la marca de Handly y reunión semanal. No necesitan Metricool y nada se publica solo.",
+      "version": "0.3.0",
       "author": {
-        "name": "Lorena Bordonaba"
+        "name": "Lorena Bordonaba (adaptación: Handly Studio)"
       },
       "license": "MIT",
-      "keywords": ["linkedin", "marketing", "español", "metricool", "claude-skills"],
+      "keywords": [
+        "linkedin",
+        "marketing",
+        "español",
+        "handly",
+        "claude-skills"
+      ],
       "category": "productivity"
     }
   ]
