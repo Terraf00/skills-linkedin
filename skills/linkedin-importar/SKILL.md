@@ -1,13 +1,15 @@
 ---
 name: linkedin-importar
-description: Importa lo que LinkedIn deja descargar (la copia de tus datos en ZIP o CSV, con tus posts, y la exportación de analíticas en XLSX) a linkedin/datos/, une textos y métricas y saca un resumen con tus posts de más y menos impresiones y si en tu cuenta se cumple lo que dice el estudio de Metricool. Úsala cuando alguien diga «te paso mis datos de LinkedIn», «he descargado mi LinkedIn», «importa mi exportación», «sube mis analíticas», o cuando el kickoff o la analista necesiten historial. No es para leer datos en directo de Metricool (usa linkedin-analista).
+description: Importa lo que LinkedIn deja descargar (la copia de tus datos en ZIP o CSV, con tus posts, y la exportación de analíticas en XLSX) a linkedin/datos/, une textos y métricas y saca un resumen con tus posts de más y menos impresiones y si en tu cuenta se cumple lo que dice el estudio de Metricool. Úsala cuando alguien diga «te paso mis datos de LinkedIn», «he descargado mi LinkedIn», «importa mi exportación», «sube mis analíticas», o cuando el kickoff o la analista necesiten historial. Es la forma de tener datos sin Metricool. No es para analizar los datos (usa linkedin-analista).
 ---
 
 # Importar tus datos de LinkedIn
 
 Con tus datos descargados, el equipo trabaja con tu historial completo: la
 redactora aprende tu voz de todos tus posts, y la analista y la estratega ven qué
-te ha funcionado de verdad, aunque Metricool lleve poco tiempo conectado.
+te ha funcionado de verdad, sin necesidad de Metricool. Con 2 posts por semana,
+basta con descargar las analíticas una vez al mes (o antes de la reunión
+semanal, si se quiere el detalle de la semana).
 
 ## Qué descargar
 

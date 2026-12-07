@@ -3,3 +3,9 @@ __pycache__/
 
 # Tus datos y tu perfil: nunca al repositorio
 linkedin/
+
+# Fuentes de pago (Beatrice): nunca al repositorio
+*.otf
+*.ttf
+*.woff
+*.woff2

@@ -1,6 +1,8 @@
 # Perfil de LinkedIn
 
 Lo rellena la skill `linkedin-kickoff`. Todas las demás lo leen antes de trabajar.
+Para Handly ya hay uno rellenado: `perfil-handly.md`. Esta plantilla vacía es
+para empezar otro perfil desde cero.
 Se guarda como `linkedin/perfil.md` en tu carpeta de trabajo (o, en claude.ai, en
 el conocimiento del Proyecto).
 
@@ -15,7 +17,7 @@ el conocimiento del Proyecto).
 
 ## 2. Cuentas
 
-| Cuenta | Tipo (perfil personal / página de empresa) | Marca en Metricool (`blogId`) | Objetivo |
+| Cuenta | Tipo (perfil personal / página de empresa) | Marca en Metricool (`blogId`, opcional) | Objetivo |
 |---|---|---|---|
 | | | | |
 

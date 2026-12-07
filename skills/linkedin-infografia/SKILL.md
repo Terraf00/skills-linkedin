@@ -1,6 +1,6 @@
 ---
 name: linkedin-infografia
-description: Diseña la imagen de un post de LinkedIn con la marca de la persona, en cuatro estilos (boceto a mano para explicar conceptos, listado tipo Notion, captura de pantalla en 16:9 para herramientas y novedades, y datos o gráficos) o en sus propias plantillas, que crea a partir de capturas de diseños suyos. Maqueta en HTML (1080×1350, o 1920×1080 la captura) y lo deja listo para exportar y programar en Metricool. Úsala cuando alguien diga «hazme una infografía», «hazme un gráfico», «explica esto con un dibujo», «hazme un listado», «hazme una captura de esta herramienta», «crea una plantilla con mi estilo», «te paso mis diseños». No es para escribir el texto del post (usa linkedin-redactora).
+description: Diseña la imagen de un post de LinkedIn con la marca de la persona, en cinco estilos (antes / después para enseñar criterio mejorando piezas genéricas, boceto a mano para explicar conceptos, listado, captura de pantalla en 16:9 y datos o gráficos) o en sus propias plantillas, que crea a partir de capturas de diseños suyos. Maqueta en HTML (1080×1350, o 1920×1080 la captura) con tipografía Beatrice y el naranja de Handly, y lo deja listo para exportar a PNG y publicar a mano. Úsala cuando alguien diga «hazme una infografía», «hazme un antes y después», «hazme un gráfico», «explica esto con un dibujo», «hazme un listado», «hazme una captura de esta herramienta», «crea una plantilla con mi estilo», «te paso mis diseños». No es para escribir el texto del post (usa linkedin-redactora).
 ---
 
 # Infografías y gráficos para LinkedIn
@@ -13,6 +13,7 @@ imagen individual es el formato que más comentarios genera: 2,80 por post
 
 | Estilo | Para qué | Plantilla |
 |---|---|---|
+| **Antes / después** | Enseñar criterio: una pieza genérica o anonimizada y su versión mejorada, con 2-3 notas | `plantilla-antes-despues.html` |
 | **1 · Boceto** | Explicar un concepto: un proceso, un ciclo, un viaje, un embudo, una escalera, un antes/después | `plantilla-boceto.html` |
 | **2 · Listado** | Una lista con categorías: herramientas, recursos, plantillas, pasos | `plantilla-listado.html` |
 | **3 · Captura** | Una herramienta o una novedad: solo la captura de pantalla, en 16:9 (1920×1080) | `plantilla-captura.html` |
@@ -24,9 +25,10 @@ explica en una línea por qué. Si tiene plantillas propias que encajan, van pri
 
 ## Antes de diseñar
 
-1. Lee `linkedin/perfil.md`: voz (sección 6) y marca visual (sección 8, con la
-   lista de sus plantillas). Si no hay marca visual, usa la plantilla tal cual y
-   avisa.
+1. Lee el perfil (`linkedin/perfil.md` si existe, o el del Proyecto; si no,
+   `../../referencias/perfil-handly.md`): voz (sección 6), marca visual
+   (sección 8, con sus plantillas) y reglas (sección 9). Las plantillas de esta
+   carpeta ya vienen con la marca de Handly.
 2. Material: un post de la redactora, un tema, una herramienta o unos datos. Si es
    un tema suelto, pide antes el post a `linkedin-redactora`: la imagen y el post
    salen de la misma idea y no repiten lo mismo.
@@ -36,9 +38,17 @@ explica en una línea por qué. Si tiene plantillas propias que encajan, van pri
 1. **Boceto en texto** (enséñalo antes de maquetar): estilo, titular, contenido y
    fuente de cada dato.
 2. **Maquetación.** Copia la plantilla del estilo a
-   `linkedin/infografias/<fecha>-<tema>.html` y cambia el contenido. Ajusta las
-   variables de `:root` a la marca del perfil y `--firma` a su nombre y usuario.
+   `linkedin/infografias/<fecha>-<tema>.html` y cambia el contenido. Las
+   variables de `:root` ya traen la marca de Handly (naranja #EB653E, negro
+   #080808, crema #FAF4EF, Beatrice) y la firma «Handly Studio ·
+   handly-studio.com». Nunca se firma con el nombre de una persona.
 3. **Por estilo:**
+   - **Antes / después:** dos imágenes (`antes.png` y `despues.png`) apiladas,
+     un titular que dice lo que se ha ganado y 2-3 notas cortas. El «antes» es
+     una pieza inventada, genérica o anonimizada: nunca de un cliente ni de una
+     marca reconocible (quita logos, nombres y textos reales). Si hay que
+     crear las dos piezas, se maquetan en HTML aparte o las hace la persona en
+     su herramienta de diseño. El naranja, solo en el «después».
    - **Boceto:** reutiliza las piezas dibujadas de `<defs>` (monigote, bombilla,
      hoja, lápiz, pila de documentos, gráfico, lupa, calendario, reloj, nube de
      pensamiento, portátil, llave, flecha) y recolócalas para el concepto. Entre 6
@@ -60,12 +70,33 @@ explica en una línea por qué. Si tiene plantillas propias que encajan, van pri
      número escrito; el eje empieza en cero.
 4. **Revisa la imagen antes de entregarla:** si hay herramienta de capturas,
    hazla y mírala. Nada se solapa, nada se sale del marco, todo se lee en el móvil.
-5. **Exportar a PNG** a 1080×1350 (la captura, a 1920×1080): captura del bloque con la herramienta de
+5. **Comprueba la tipografía** antes de exportar (ver «La tipografía
+   Beatrice»). Si se ve con la de respaldo, avisa: el PNG no saldría con la
+   marca.
+6. **Exportar a PNG** a 1080×1350 (la captura, a 1920×1080): captura del bloque con la herramienta de
    capturas si la hay; si no, abrir el HTML en el navegador y hacer la captura a
    mano.
-6. **Publicar:** pasa el texto del post y la imagen a `linkedin-community-manager`.
-   Para programarla por Metricool, la imagen necesita URL pública o un enlace de
-   Drive/Dropbox.
+7. **Publicar:** pasa el texto del post y la imagen a `linkedin-community-manager`,
+   que lo deja listo para programar a mano en LinkedIn. Esta skill no publica.
+
+## La tipografía Beatrice
+
+Beatrice es de pago y no está en Google Fonts, así que **no se incluye en este
+repositorio** (es público y la licencia no permite repartirla). Las plantillas
+la piden por nombre y, si no la encuentran, usan Inter. Para que el PNG salga
+con Beatrice hay dos caminos:
+
+- **Instalarla en el ordenador** donde se abre el HTML para exportar (doble clic
+  en cada archivo `.otf` → Instalar). Es lo más sencillo.
+- **Dejar los archivos** `beatrice-regular.otf`, `beatrice-medium.otf` y
+  `beatrice-bold.otf` en `linkedin/fuentes/`, junto a `linkedin/infografias/`.
+  Las plantillas los buscan ahí (`../fuentes/`). `linkedin/` no se sube nunca a
+  GitHub.
+
+Para comprobarlo: en el navegador, la «g» y la «a» de Beatrice no son las de
+Inter; o en la consola, `document.fonts.check('700 40px Beatrice')` debe dar
+`true`. En claude.ai (sin ordenador), la vista previa saldrá con Inter: es
+normal, lo que cuenta es el PNG que se exporte en un equipo con la fuente.
 
 ## Crear plantillas con tus diseños
 
@@ -94,8 +125,10 @@ otra marca, no se reproducen sus textos, logos ni ilustraciones.
 
 - El titular dice la conclusión («Los carruseles tienen más del doble de
   impresiones»), no el tema («Impresiones por formato»).
-- Ningún número sin fuente: tu cuenta (Metricool) o el estudio, escrita en la
-  imagen.
+- Ningún número sin fuente: tu cuenta (analíticas de LinkedIn) o el estudio,
+  escrita en la imagen.
+- Nunca trabajos de clientes ni piezas reconocibles de otras empresas (reglas
+  del perfil, sección 9).
 - Nada de datos inventados para que el gráfico quede bonito. Si faltan valores,
   se piden.
 - Revisa los tics de `../../referencias/tics-ia-es.md` también aquí.

@@ -1,10 +1,17 @@
 {
   "name": "equipo-linkedin",
-  "description": "Tu equipo de LinkedIn en español: kickoff, importación de tus datos de LinkedIn, redactora con tu voz, estratega con el estudio de LinkedIn 2026 de Metricool, analista y community manager conectadas a Metricool, infografías y gráficos, y una reunión semanal que lo une todo.",
-  "version": "0.2.0",
+  "description": "Equipo de LinkedIn en español adaptado a Handly Studio: kickoff con el perfil de Handly ya rellenado, importación de tus datos de LinkedIn, redactora con voz de estudio y sin tics de IA, estratega (con DataForSEO opcional), analista y community manager sin Metricool, infografías con Beatrice y el naranja de Handly, y una reunión semanal que lo une todo. Nada se publica solo.",
+  "version": "0.3.0",
   "author": {
-    "name": "Lorena Bordonaba"
+    "name": "Lorena Bordonaba (adaptación: Handly Studio)"
   },
   "license": "MIT",
-  "keywords": ["linkedin", "marketing", "español", "metricool", "claude-skills", "contenido"]
+  "keywords": [
+    "linkedin",
+    "marketing",
+    "español",
+    "handly",
+    "claude-skills",
+    "contenido"
+  ]
 }
